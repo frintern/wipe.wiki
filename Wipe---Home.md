@@ -12,7 +12,7 @@ The goal of this project is to create a solution that improves the lives of peop
 
 The notes for the research are attached here for anyone to go through and learn from the process.
 
-[Cezer's research notes and proposed solution](https://drive.google.com/open?id=1fiPZYTt-oMMGmZ-MUKUwAjfxwHcZVyJM076gZcf7ZHY)
-[Ibrahim's research notes and proposed solution](https://drive.google.com/open?id=1o5UExFSjVGQwgn2fbhkCHaOjWBPnwfgbCliLfx5AErU)
-[Godson's research notes and proposed solution](https://docs.google.com/document/d/1hI3Dcd1mvY0iu7_Kn9HhYWQlB5rC6Q_Hu3xOl5Rg170/edit?usp=sharing)
-[Joel's research notes and proposed solution](https://drive.google.com/open?id=1-Gs-XAYUOhQOMBv1WYA4sUKPKtSZKww30REySCPsees)
+* [Cezer's research notes and proposed solution](https://drive.google.com/open?id=1fiPZYTt-oMMGmZ-MUKUwAjfxwHcZVyJM076gZcf7ZHY)
+* [Ibrahim's research notes and proposed solution](https://drive.google.com/open?id=1o5UExFSjVGQwgn2fbhkCHaOjWBPnwfgbCliLfx5AErU)
+* [Godson's research notes and proposed solution](https://docs.google.com/document/d/1hI3Dcd1mvY0iu7_Kn9HhYWQlB5rC6Q_Hu3xOl5Rg170/edit?usp=sharing)
+* [Joel's research notes and proposed solution](https://drive.google.com/open?id=1-Gs-XAYUOhQOMBv1WYA4sUKPKtSZKww30REySCPsees)
