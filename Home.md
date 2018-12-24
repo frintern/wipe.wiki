@@ -1,3 +1,4 @@
+## Wipe
 Wipe was conceptualised by the first cohort of the Frintern Learning and Growth Lab. 
 
 Individuals who go through the lab start with a design exercise to learn the art of problem-solving. 
