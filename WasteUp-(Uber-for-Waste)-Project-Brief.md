@@ -16,7 +16,7 @@ A web app (PWA) to help individuals find, request and pay professional waste man
 - Pay for waste pickup and disposal:
     - Users should be able to quickly pay waste companies using online payments and/or USSD and see past payment history
     - Waste companies should be able to get notification of received payments and see all payments from all their customers
-Schedule waste pickup and disposal:
+- Schedule waste pickup and disposal:
     - Users should be able to schedule future waste pickup and disposal and payment. The schedule can be monthly or weekly.
     - Waste companies should be able to see scheduled requests and get reminders to pick up waste
 
